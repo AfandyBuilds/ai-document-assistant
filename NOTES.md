@@ -1,0 +1,1 @@
+One important limitation: getContentType() contains information supplied by the client. It is useful as initial validation, but it is not strong security validation. A production implementation should inspect the actual file contents, for example with Apache Tika.
